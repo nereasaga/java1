@@ -1,0 +1,16 @@
+package datasource;
+
+import java.sql.Connection;
+import java.sql.DriverManager;
+import java.sql.SQLException;
+
+public class Database {
+    private static final String URL = "jdbc:mysql://localhost:3306/";
+    private static final String DB = "banco";
+    private static final String USER = "root";
+    private static final String PSW = "1234";
+
+    public static Connection getConnection() throws SQLException {
+        return DriverManager.getConnection(URL + DB, USER, PSW);
+    }
+}

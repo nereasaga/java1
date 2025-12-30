@@ -1,0 +1,30 @@
+package es.ipartek.EjercicioGenericos2.modelo;
+
+public class Lacteo extends Producto{
+    private int cantidad;
+    private int proteinas;
+
+    public Lacteo(String nombre, double precio, int cantidad, int proteinas) {
+        super(nombre, precio);
+        this.cantidad = cantidad;
+        this.proteinas = proteinas;
+    }
+
+    public int getCantidad() {
+        return cantidad;
+    }
+
+    public int getProteinas() {
+        return proteinas;
+    }
+
+    @Override
+    public double getPrecio() {
+        return super.getPrecio() * cantidad;
+    }
+
+    @Override
+    public double getPeso() {
+        return 1.5 * cantidad;
+    }
+}
